@@ -1,0 +1,5 @@
+{"order_id":"ORD-10001","user_id":"U-001","status":"CREATED","order_amount":199.00,"event_time":"2026-06-30T10:00:00.000","source_system":"mall"}
+{"order_id":"ORD-10001","user_id":"U-001","status":"PAID","order_amount":199.00,"event_time":"2026-06-30T10:05:00.000","source_system":"payment"}
+{"order_id":"ORD-10001","user_id":"U-001","status":"SHIPPED","order_amount":199.00,"event_time":"2026-06-30T14:30:00.000","source_system":"wms"}
+{"order_id":"ORD-10002","user_id":"U-002","status":"CREATED","order_amount":58.50,"event_time":"2026-06-30T11:00:00.000","source_system":"mall"}
+{"order_id":"ORD-10002","user_id":"U-002","status":"CANCELLED","order_amount":58.50,"event_time":"2026-06-30T11:10:00.000","source_system":"mall"}
